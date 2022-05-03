@@ -4,5 +4,5 @@
 4. How do you run Cucumber files?
 5. What are the keywords you are aware of in Cucumber?
 6. What are the important attributes of Test runner file?
-7. 
+7. How many scenarios we can write in 1 future file?
  
